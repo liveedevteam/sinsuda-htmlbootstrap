@@ -280,6 +280,12 @@ html {
 }
 
 /* ===== Language Switcher ===== */
+.lang-switcher-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
 .lang-btn {
     border: 1px solid rgba(255, 255, 255, 0.5);
     color: rgba(255, 255, 255, 0.8);
@@ -287,6 +293,7 @@ html {
     font-size: 0.85rem;
     padding: 0.35rem 0.75rem;
     transition: all 0.3s ease;
+    min-width: 45px;
 }
 
 .lang-btn:hover {
@@ -309,4 +316,32 @@ html {
 .btn-group .lang-btn:last-child {
     border-top-left-radius: 0;
     border-bottom-left-radius: 0;
+}
+
+/* Mobile responsive language switcher */
+@media (max-width: 991px) {
+    .lang-switcher-wrapper {
+        margin-top: 1rem;
+        padding-top: 1rem;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        justify-content: flex-start;
+    }
+    
+    .lang-switcher-wrapper .btn-group {
+        width: 100%;
+        display: flex;
+    }
+    
+    .lang-btn {
+        flex: 1;
+        font-size: 0.9rem;
+        padding: 0.5rem 1rem;
+        min-width: auto;
+    }
+}
+
+@media (min-width: 992px) {
+    .lang-switcher-wrapper {
+        margin-left: 0.5rem;
+    }
 }

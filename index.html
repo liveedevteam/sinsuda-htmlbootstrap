@@ -39,10 +39,10 @@
                     <li class="nav-item">
                         <a class="nav-link btn-orange" href="#book" data-en="Book Now" data-th="จองเลย">Book Now</a>
                     </li>
-                    <li class="nav-item">
-                        <div class="btn-group ms-2" role="group">
-                            <button type="button" class="btn btn-sm btn-outline-light lang-btn" onclick="switchLanguage('en')">EN</button>
-                            <button type="button" class="btn btn-sm btn-outline-light lang-btn" onclick="switchLanguage('th')">TH</button>
+                    <li class="nav-item lang-switcher-wrapper">
+                        <div class="btn-group" role="group" aria-label="Language switcher">
+                            <button type="button" class="btn btn-sm btn-outline-light lang-btn" onclick="switchLanguage('en')" aria-label="Switch to English">EN</button>
+                            <button type="button" class="btn btn-sm btn-outline-light lang-btn" onclick="switchLanguage('th')" aria-label="Switch to Thai">TH</button>
                         </div>
                     </li>
                 </ul>
