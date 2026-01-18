@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pang Hotel - Premium Hotel in Phatthalung</title>
+    <title data-en="Pang Hotel - Premium Hotel in Phatthalung" data-th="ปางโฮเทล - โรงแรมพรีเมียมในพัทลุง">Pang Hotel - Premium Hotel in Phatthalung</title>
     
     <!-- Bootstrap 5 CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -25,19 +25,25 @@
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto">
                     <li class="nav-item">
-                        <a class="nav-link" href="#home">Home</a>
+                        <a class="nav-link" href="#home" data-en="Home" data-th="หน้าแรก">Home</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#about">About</a>
+                        <a class="nav-link" href="#about" data-en="About" data-th="เกี่ยวกับ">About</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#rooms">Rooms</a>
+                        <a class="nav-link" href="#rooms" data-en="Rooms" data-th="ห้องพัก">Rooms</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#contact">Contact</a>
+                        <a class="nav-link" href="#contact" data-en="Contact" data-th="ติดต่อ">Contact</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link btn-orange" href="#book">Book Now</a>
+                        <a class="nav-link btn-orange" href="#book" data-en="Book Now" data-th="จองเลย">Book Now</a>
+                    </li>
+                    <li class="nav-item">
+                        <div class="btn-group ms-2" role="group">
+                            <button type="button" class="btn btn-sm btn-outline-light lang-btn" onclick="switchLanguage('en')">EN</button>
+                            <button type="button" class="btn btn-sm btn-outline-light lang-btn" onclick="switchLanguage('th')">TH</button>
+                        </div>
                     </li>
                 </ul>
             </div>
@@ -51,10 +57,10 @@
                 <div class="row h-100 align-items-center">
                     <div class="col-lg-8 mx-auto text-center text-white">
                         <h1 class="display-1 fw-bold mb-3">PANG HOTEL</h1>
-                        <p class="lead mb-4">Experience Luxury in the Heart of Phatthalung</p>
-                        <p class="fs-5 mb-5">Where Comfort Meets Excellence</p>
-                        <a href="#rooms" class="btn btn-orange btn-lg me-3">Explore Rooms</a>
-                        <a href="#contact" class="btn btn-outline-light btn-lg">Contact Us</a>
+                        <p class="lead mb-4" data-en="Experience Luxury in the Heart of Phatthalung" data-th="สัมผัสความหรูหราใจกลางเมืองพัทลุง">Experience Luxury in the Heart of Phatthalung</p>
+                        <p class="fs-5 mb-5" data-en="Where Comfort Meets Excellence" data-th="ที่ซึ่งความสะดวกสบายผสานความเป็นเลิศ">Where Comfort Meets Excellence</p>
+                        <a href="#rooms" class="btn btn-orange btn-lg me-3" data-en="Explore Rooms" data-th="สำรวจห้องพัก">Explore Rooms</a>
+                        <a href="#contact" class="btn btn-outline-light btn-lg" data-en="Contact Us" data-th="ติดต่อเรา">Contact Us</a>
                     </div>
                 </div>
             </div>
@@ -66,37 +72,37 @@
         <div class="container">
             <div class="row align-items-center">
                 <div class="col-lg-6 mb-4 mb-lg-0">
-                    <h2 class="display-4 fw-bold mb-4">Welcome to Pang Hotel</h2>
-                    <p class="lead text-muted mb-4">
+                    <h2 class="display-4 fw-bold mb-4" data-en="Welcome to Pang Hotel" data-th="ยินดีต้อนรับสู่ปางโฮเทล">Welcome to Pang Hotel</h2>
+                    <p class="lead text-muted mb-4" data-en="Nestled in the beautiful province of Phatthalung, Pang Hotel offers an unforgettable stay experience combining modern luxury with traditional Thai hospitality." data-th="ตั้งอยู่ในจังหวัดพัทลุงที่สวยงาม ปางโฮเทลมอบประสบการณ์การพักที่น่าจดจำด้วยความหรูหราสมัยใหม่ผสานการต้อนรับแบบไทยดั้งเดิม">
                         Nestled in the beautiful province of Phatthalung, Pang Hotel offers an unforgettable stay experience combining modern luxury with traditional Thai hospitality.
                     </p>
                     <div class="row g-4">
                         <div class="col-md-6">
                             <div class="feature-box">
                                 <i class="bi bi-geo-alt-fill text-orange fs-3 mb-3"></i>
-                                <h5>Prime Location</h5>
-                                <p class="text-muted">Located in the heart of Phatthalung, close to major attractions</p>
+                                <h5 data-en="Prime Location" data-th="ทำเลยอดเยี่ยม">Prime Location</h5>
+                                <p class="text-muted" data-en="Located in the heart of Phatthalung, close to major attractions" data-th="ตั้งอยู่ใจกลางเมืองพัทลุง ใกล้สถานที่ท่องเที่ยวหลัก">Located in the heart of Phatthalung, close to major attractions</p>
                             </div>
                         </div>
                         <div class="col-md-6">
                             <div class="feature-box">
                                 <i class="bi bi-wifi text-orange fs-3 mb-3"></i>
-                                <h5>Free Wi-Fi</h5>
-                                <p class="text-muted">High-speed internet access throughout the hotel</p>
+                                <h5 data-en="Free Wi-Fi" data-th="ไวไฟฟรี">Free Wi-Fi</h5>
+                                <p class="text-muted" data-en="High-speed internet access throughout the hotel" data-th="อินเทอร์เน็ตความเร็วสูงทั่วทั้งโรงแรม">High-speed internet access throughout the hotel</p>
                             </div>
                         </div>
                         <div class="col-md-6">
                             <div class="feature-box">
                                 <i class="bi bi-car-front-fill text-orange fs-3 mb-3"></i>
-                                <h5>Free Parking</h5>
-                                <p class="text-muted">Complimentary parking for all our guests</p>
+                                <h5 data-en="Free Parking" data-th="ที่จอดรถฟรี">Free Parking</h5>
+                                <p class="text-muted" data-en="Complimentary parking for all our guests" data-th="ที่จอดรถฟรีสำหรับแขกทุกท่าน">Complimentary parking for all our guests</p>
                             </div>
                         </div>
                         <div class="col-md-6">
                             <div class="feature-box">
                                 <i class="bi bi-clock-fill text-orange fs-3 mb-3"></i>
-                                <h5>24/7 Service</h5>
-                                <p class="text-muted">Round-the-clock reception and room service</p>
+                                <h5 data-en="24/7 Service" data-th="บริการ 24 ชั่วโมง">24/7 Service</h5>
+                                <p class="text-muted" data-en="Round-the-clock reception and room service" data-th="แผนกต้อนรับและรูมเซอร์วิสตลอด 24 ชั่วโมง">Round-the-clock reception and room service</p>
                             </div>
                         </div>
                     </div>
@@ -112,8 +118,8 @@
     <section id="rooms" class="py-5 bg-light">
         <div class="container">
             <div class="text-center mb-5">
-                <h2 class="display-4 fw-bold mb-3">Our Rooms</h2>
-                <p class="lead text-muted">Choose from our carefully designed room types to suit your needs</p>
+                <h2 class="display-4 fw-bold mb-3" data-en="Our Rooms" data-th="ห้องพักของเรา">Our Rooms</h2>
+                <p class="lead text-muted" data-en="Choose from our carefully designed room types to suit your needs" data-th="เลือกห้องพักที่ออกแบบมาอย่างประณีตให้เหมาะกับความต้องการของคุณ">Choose from our carefully designed room types to suit your needs</p>
             </div>
             
             <div class="row g-4">
@@ -122,17 +128,17 @@
                     <div class="room-card card h-100 border-0 shadow-sm">
                         <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=600" class="card-img-top" alt="Standard Room">
                         <div class="card-body">
-                            <h5 class="card-title fw-bold">Standard Room</h5>
-                            <p class="card-text text-muted">Comfortable and cozy room perfect for solo travelers or couples seeking quality accommodation.</p>
+                            <h5 class="card-title fw-bold" data-en="Standard Room" data-th="ห้องมาตรฐาน">Standard Room</h5>
+                            <p class="card-text text-muted" data-en="Comfortable and cozy room perfect for solo travelers or couples seeking quality accommodation." data-th="ห้องสะดวกสบายและอบอุ่น เหมาะสำหรับนักท่องเที่ยวเดี่ยวหรือคู่รักที่ต้องการที่พักคุณภาพ">Comfortable and cozy room perfect for solo travelers or couples seeking quality accommodation.</p>
                             <ul class="list-unstyled">
-                                <li><i class="bi bi-check-circle-fill text-orange me-2"></i>25 sqm</li>
-                                <li><i class="bi bi-check-circle-fill text-orange me-2"></i>Queen bed</li>
-                                <li><i class="bi bi-check-circle-fill text-orange me-2"></i>Air conditioning</li>
-                                <li><i class="bi bi-check-circle-fill text-orange me-2"></i>Private bathroom</li>
+                                <li><i class="bi bi-check-circle-fill text-orange me-2"></i>25 <span data-en="sqm" data-th="ตร.ม.">sqm</span></li>
+                                <li><i class="bi bi-check-circle-fill text-orange me-2"></i><span data-en="Queen bed" data-th="เตียงควีนไซส์">Queen bed</span></li>
+                                <li><i class="bi bi-check-circle-fill text-orange me-2"></i><span data-en="Air conditioning" data-th="เครื่องปรับอากาศ">Air conditioning</span></li>
+                                <li><i class="bi bi-check-circle-fill text-orange me-2"></i><span data-en="Private bathroom" data-th="ห้องน้ำส่วนตัว">Private bathroom</span></li>
                             </ul>
                         </div>
                         <div class="card-footer bg-white border-0 pb-3">
-                            <a href="#book" class="btn btn-orange w-100">Book Now</a>
+                            <a href="#book" class="btn btn-orange w-100" data-en="Book Now" data-th="จองเลย">Book Now</a>
                         </div>
                     </div>
                 </div>
@@ -142,17 +148,17 @@
                     <div class="room-card card h-100 border-0 shadow-sm">
                         <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=600" class="card-img-top" alt="Deluxe Room">
                         <div class="card-body">
-                            <h5 class="card-title fw-bold">Deluxe Room</h5>
-                            <p class="card-text text-muted">Spacious room with enhanced amenities for a more comfortable stay and relaxation.</p>
+                            <h5 class="card-title fw-bold" data-en="Deluxe Room" data-th="ห้องดีลักซ์">Deluxe Room</h5>
+                            <p class="card-text text-muted" data-en="Spacious room with enhanced amenities for a more comfortable stay and relaxation." data-th="ห้องพักขนาดกว้างพร้อมสิ่งอำนวยความสะดวกสบายเพิ่มเติมและการพักผ่อน">Spacious room with enhanced amenities for a more comfortable stay and relaxation.</p>
                             <ul class="list-unstyled">
-                                <li><i class="bi bi-check-circle-fill text-orange me-2"></i>35 sqm</li>
-                                <li><i class="bi bi-check-circle-fill text-orange me-2"></i>King bed</li>
-                                <li><i class="bi bi-check-circle-fill text-orange me-2"></i>Work desk</li>
-                                <li><i class="bi bi-check-circle-fill text-orange me-2"></i>City view</li>
+                                <li><i class="bi bi-check-circle-fill text-orange me-2"></i>35 <span data-en="sqm" data-th="ตร.ม.">sqm</span></li>
+                                <li><i class="bi bi-check-circle-fill text-orange me-2"></i><span data-en="King bed" data-th="เตียงคิงไซส์">King bed</span></li>
+                                <li><i class="bi bi-check-circle-fill text-orange me-2"></i><span data-en="Work desk" data-th="โต๊ะทำงาน">Work desk</span></li>
+                                <li><i class="bi bi-check-circle-fill text-orange me-2"></i><span data-en="City view" data-th="วิวเมือง">City view</span></li>
                             </ul>
                         </div>
                         <div class="card-footer bg-white border-0 pb-3">
-                            <a href="#book" class="btn btn-orange w-100">Book Now</a>
+                            <a href="#book" class="btn btn-orange w-100" data-en="Book Now" data-th="จองเลย">Book Now</a>
                         </div>
                     </div>
                 </div>
@@ -162,17 +168,17 @@
                     <div class="room-card card h-100 border-0 shadow-sm">
                         <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=600" class="card-img-top" alt="Premium Room">
                         <div class="card-body">
-                            <h5 class="card-title fw-bold">Premium Room</h5>
-                            <p class="card-text text-muted">Luxurious accommodation with premium facilities and stunning views for discerning guests.</p>
+                            <h5 class="card-title fw-bold" data-en="Premium Room" data-th="ห้องพรีเมี่ยม">Premium Room</h5>
+                            <p class="card-text text-muted" data-en="Luxurious accommodation with premium facilities and stunning views for discerning guests." data-th="ที่พักหรูหราพร้อมสิ่งอำนวยความสะดวกชั้นเลิศและวิวที่สวยงามสำหรับแขกผู้ที่ทรงคุณค่า">Luxurious accommodation with premium facilities and stunning views for discerning guests.</p>
                             <ul class="list-unstyled">
-                                <li><i class="bi bi-check-circle-fill text-orange me-2"></i>45 sqm</li>
-                                <li><i class="bi bi-check-circle-fill text-orange me-2"></i>King bed</li>
-                                <li><i class="bi bi-check-circle-fill text-orange me-2"></i>Living area</li>
-                                <li><i class="bi bi-check-circle-fill text-orange me-2"></i>Mountain view</li>
+                                <li><i class="bi bi-check-circle-fill text-orange me-2"></i>45 <span data-en="sqm" data-th="ตร.ม.">sqm</span></li>
+                                <li><i class="bi bi-check-circle-fill text-orange me-2"></i><span data-en="King bed" data-th="เตียงคิงไซส์">King bed</span></li>
+                                <li><i class="bi bi-check-circle-fill text-orange me-2"></i><span data-en="Living area" data-th="พื้นที่นั่งเล่น">Living area</span></li>
+                                <li><i class="bi bi-check-circle-fill text-orange me-2"></i><span data-en="Mountain view" data-th="วิวภูเขา">Mountain view</span></li>
                             </ul>
                         </div>
                         <div class="card-footer bg-white border-0 pb-3">
-                            <a href="#book" class="btn btn-orange w-100">Book Now</a>
+                            <a href="#book" class="btn btn-orange w-100" data-en="Book Now" data-th="จองเลย">Book Now</a>
                         </div>
                     </div>
                 </div>
@@ -182,17 +188,17 @@
                     <div class="room-card card h-100 border-0 shadow-sm">
                         <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600" class="card-img-top" alt="Super Premium Room">
                         <div class="card-body">
-                            <h5 class="card-title fw-bold">Super Premium Room</h5>
-                            <p class="card-text text-muted">Ultimate luxury suite with exclusive amenities and services for an exceptional experience.</p>
+                            <h5 class="card-title fw-bold" data-en="Super Premium Room" data-th="ห้องซูเปอร์พรีเมี่ยม">Super Premium Room</h5>
+                            <p class="card-text text-muted" data-en="Ultimate luxury suite with exclusive amenities and services for an exceptional experience." data-th="ห้องสวีทหรูหราขั้นสูงสุดพร้อวมสิ่งอำนวยความสะดวกพิเศษและบริการสำหรับประสบการณ์ที่ไม่เหมือนใคร">Ultimate luxury suite with exclusive amenities and services for an exceptional experience.</p>
                             <ul class="list-unstyled">
-                                <li><i class="bi bi-check-circle-fill text-orange me-2"></i>60 sqm</li>
-                                <li><i class="bi bi-check-circle-fill text-orange me-2"></i>King bed + sofa bed</li>
-                                <li><i class="bi bi-check-circle-fill text-orange me-2"></i>Jacuzzi</li>
-                                <li><i class="bi bi-check-circle-fill text-orange me-2"></i>Panoramic view</li>
+                                <li><i class="bi bi-check-circle-fill text-orange me-2"></i>60 <span data-en="sqm" data-th="ตร.ม.">sqm</span></li>
+                                <li><i class="bi bi-check-circle-fill text-orange me-2"></i><span data-en="King bed + sofa bed" data-th="เตียงคิง + โซฟาเบด">King bed + sofa bed</span></li>
+                                <li><i class="bi bi-check-circle-fill text-orange me-2"></i><span data-en="Jacuzzi" data-th="จากุซซี่">Jacuzzi</span></li>
+                                <li><i class="bi bi-check-circle-fill text-orange me-2"></i><span data-en="Panoramic view" data-th="วิวแบบพาโนรามา">Panoramic view</span></li>
                             </ul>
                         </div>
                         <div class="card-footer bg-white border-0 pb-3">
-                            <a href="#book" class="btn btn-orange w-100">Book Now</a>
+                            <a href="#book" class="btn btn-orange w-100" data-en="Book Now" data-th="จองเลย">Book Now</a>
                         </div>
                     </div>
                 </div>
@@ -205,21 +211,21 @@
         <div class="container">
             <div class="row">
                 <div class="col-lg-6 mb-4 mb-lg-0">
-                    <h2 class="display-5 fw-bold mb-4">Get in Touch</h2>
-                    <p class="lead text-muted mb-4">We're here to make your stay unforgettable. Contact us for reservations or inquiries.</p>
+                    <h2 class="display-5 fw-bold mb-4" data-en="Get in Touch" data-th="ติดต่อเรา">Get in Touch</h2>
+                    <p class="lead text-muted mb-4" data-en="We're here to make your stay unforgettable. Contact us for reservations or inquiries." data-th="เราพร้อมที่จะทำให้การพักของคุณน่าจดจำ ติดต่อเราสำหรับการจองห้องหรือสอบถาม">We're here to make your stay unforgettable. Contact us for reservations or inquiries.</p>
                     
                     <div class="contact-info mb-3">
                         <i class="bi bi-geo-alt-fill text-orange fs-4 me-3"></i>
                         <div class="d-inline-block">
-                            <h6 class="mb-0">Address</h6>
-                            <p class="text-muted mb-0">Phatthalung, Thailand</p>
+                            <h6 class="mb-0" data-en="Address" data-th="ที่อยู่">Address</h6>
+                            <p class="text-muted mb-0" data-en="Phatthalung, Thailand" data-th="จังหวัดพัทลุง ประเทศไทย">Phatthalung, Thailand</p>
                         </div>
                     </div>
                     
                     <div class="contact-info mb-3">
                         <i class="bi bi-telephone-fill text-orange fs-4 me-3"></i>
                         <div class="d-inline-block">
-                            <h6 class="mb-0">Phone</h6>
+                            <h6 class="mb-0" data-en="Phone" data-th="โทรศัพท์">Phone</h6>
                             <p class="text-muted mb-0">+66 (0) XX-XXX-XXXX</p>
                         </div>
                     </div>
@@ -227,7 +233,7 @@
                     <div class="contact-info mb-3">
                         <i class="bi bi-envelope-fill text-orange fs-4 me-3"></i>
                         <div class="d-inline-block">
-                            <h6 class="mb-0">Email</h6>
+                            <h6 class="mb-0" data-en="Email" data-th="อีเมล">Email</h6>
                             <p class="text-muted mb-0">info@panghotel.com</p>
                         </div>
                     </div>
@@ -242,45 +248,45 @@
                 <div class="col-lg-6">
                     <div id="book" class="card border-0 shadow-lg">
                         <div class="card-body p-4">
-                            <h4 class="mb-4">Book Your Stay</h4>
+                            <h4 class="mb-4" data-en="Book Your Stay" data-th="จองห้องพักของคุณ">Book Your Stay</h4>
                             <form>
                                 <div class="mb-3">
-                                    <label for="name" class="form-label">Full Name</label>
+                                    <label for="name" class="form-label" data-en="Full Name" data-th="ชื่อ-นามสกุล">Full Name</label>
                                     <input type="text" class="form-control" id="name" required>
                                 </div>
                                 <div class="mb-3">
-                                    <label for="email" class="form-label">Email Address</label>
+                                    <label for="email" class="form-label" data-en="Email Address" data-th="อีเมล">Email Address</label>
                                     <input type="email" class="form-control" id="email" required>
                                 </div>
                                 <div class="mb-3">
-                                    <label for="phone" class="form-label">Phone Number</label>
+                                    <label for="phone" class="form-label" data-en="Phone Number" data-th="เบอร์โทรศัพท์">Phone Number</label>
                                     <input type="tel" class="form-control" id="phone" required>
                                 </div>
                                 <div class="row">
                                     <div class="col-md-6 mb-3">
-                                        <label for="checkin" class="form-label">Check-in</label>
+                                        <label for="checkin" class="form-label" data-en="Check-in" data-th="วันเช็คอิน">Check-in</label>
                                         <input type="date" class="form-control" id="checkin" required>
                                     </div>
                                     <div class="col-md-6 mb-3">
-                                        <label for="checkout" class="form-label">Check-out</label>
+                                        <label for="checkout" class="form-label" data-en="Check-out" data-th="วันเช็คเอาท์">Check-out</label>
                                         <input type="date" class="form-control" id="checkout" required>
                                     </div>
                                 </div>
                                 <div class="mb-3">
-                                    <label for="roomtype" class="form-label">Room Type</label>
+                                    <label for="roomtype" class="form-label" data-en="Room Type" data-th="ประเภทห้องพัก">Room Type</label>
                                     <select class="form-select" id="roomtype" required>
-                                        <option value="">Select room type</option>
-                                        <option value="standard">Standard Room</option>
-                                        <option value="deluxe">Deluxe Room</option>
-                                        <option value="premium">Premium Room</option>
-                                        <option value="super-premium">Super Premium Room</option>
+                                        <option value="" data-en="Select room type" data-th="เลือกประเภทห้องพัก">Select room type</option>
+                                        <option value="standard" data-en="Standard Room" data-th="ห้องมาตรฐาน">Standard Room</option>
+                                        <option value="deluxe" data-en="Deluxe Room" data-th="ห้องดีลักซ์">Deluxe Room</option>
+                                        <option value="premium" data-en="Premium Room" data-th="ห้องพรีเมี่ยม">Premium Room</option>
+                                        <option value="super-premium" data-en="Super Premium Room" data-th="ห้องซูเปอร์พรีเมี่ยม">Super Premium Room</option>
                                     </select>
                                 </div>
                                 <div class="mb-3">
-                                    <label for="message" class="form-label">Special Requests</label>
+                                    <label for="message" class="form-label" data-en="Special Requests" data-th="คำขอพิเศษ">Special Requests</label>
                                     <textarea class="form-control" id="message" rows="3"></textarea>
                                 </div>
-                                <button type="submit" class="btn btn-orange btn-lg w-100">Submit Booking Request</button>
+                                <button type="submit" class="btn btn-orange btn-lg w-100" data-en="Submit Booking Request" data-th="ส่งคำขอจอง">Submit Booking Request</button>
                             </form>
                         </div>
                     </div>
@@ -295,20 +301,20 @@
             <div class="row">
                 <div class="col-lg-4 mb-4 mb-lg-0">
                     <h5 class="fw-bold mb-3"><i class="bi bi-building"></i> PANG HOTEL</h5>
-                    <p class="text-muted">Experience luxury and comfort in the heart of Phatthalung. Your perfect getaway awaits.</p>
+                    <p class="text-muted" data-en="Experience luxury and comfort in the heart of Phatthalung. Your perfect getaway awaits." data-th="สัมผัสความหรูหราและความสะดวกสบายในใจกลางเมืองพัทลุง การพักผ่อนที่สมบูรณ์แบบของคุณกำลังรอคุณอยู่">Experience luxury and comfort in the heart of Phatthalung. Your perfect getaway awaits.</p>
                 </div>
                 <div class="col-lg-4 mb-4 mb-lg-0">
-                    <h5 class="fw-bold mb-3">Quick Links</h5>
+                    <h5 class="fw-bold mb-3" data-en="Quick Links" data-th="ลิงก์ด่วน">Quick Links</h5>
                     <ul class="list-unstyled">
-                        <li><a href="#home" class="text-muted text-decoration-none">Home</a></li>
-                        <li><a href="#about" class="text-muted text-decoration-none">About Us</a></li>
-                        <li><a href="#rooms" class="text-muted text-decoration-none">Rooms</a></li>
-                        <li><a href="#contact" class="text-muted text-decoration-none">Contact</a></li>
+                        <li><a href="#home" class="text-muted text-decoration-none" data-en="Home" data-th="หน้าแรก">Home</a></li>
+                        <li><a href="#about" class="text-muted text-decoration-none" data-en="About Us" data-th="เกี่ยวกับเรา">About Us</a></li>
+                        <li><a href="#rooms" class="text-muted text-decoration-none" data-en="Rooms" data-th="ห้องพัก">Rooms</a></li>
+                        <li><a href="#contact" class="text-muted text-decoration-none" data-en="Contact" data-th="ติดต่อ">Contact</a></li>
                     </ul>
                 </div>
                 <div class="col-lg-4">
-                    <h5 class="fw-bold mb-3">Follow Us</h5>
-                    <p class="text-muted">Stay connected with us on social media for updates and special offers.</p>
+                    <h5 class="fw-bold mb-3" data-en="Follow Us" data-th="ติดตามเรา">Follow Us</h5>
+                    <p class="text-muted" data-en="Stay connected with us on social media for updates and special offers." data-th="ติดตามเราบนโซเชียลมีเดียสำหรับข่าวสารและข้อเสนอพิเศษ">Stay connected with us on social media for updates and special offers.</p>
                     <div class="social-links">
                         <a href="#" class="text-white me-3 fs-5"><i class="bi bi-facebook"></i></a>
                         <a href="#" class="text-white me-3 fs-5"><i class="bi bi-instagram"></i></a>
@@ -320,7 +326,7 @@
             <hr class="my-4 border-secondary">
             <div class="row">
                 <div class="col-12 text-center">
-                    <p class="mb-0 text-muted">&copy; 2026 Pang Hotel. All rights reserved.</p>
+                    <p class="mb-0 text-muted" data-en="&copy; 2026 Pang Hotel. All rights reserved." data-th="&copy; 2026 ปางโฮเทล สงวนลิขสิทธิ์">&copy; 2026 Pang Hotel. All rights reserved.</p>
                 </div>
             </div>
         </div>
@@ -343,6 +349,48 @@
                     });
                 }
             });
+        });
+
+        // Multi-language support
+        let currentLang = localStorage.getItem('language') || 'en';
+
+        function switchLanguage(lang) {
+            currentLang = lang;
+            localStorage.setItem('language', lang);
+            
+            // Update HTML lang attribute
+            document.documentElement.lang = lang;
+            
+            // Update all elements with language attributes
+            const elements = document.querySelectorAll('[data-en], [data-th]');
+            elements.forEach(element => {
+                const translation = element.getAttribute(`data-${lang}`);
+                if (translation) {
+                    // Handle different element types
+                    if (element.tagName === 'INPUT' || element.tagName === 'TEXTAREA') {
+                        element.placeholder = translation;
+                    } else if (element.tagName === 'OPTION') {
+                        element.textContent = translation;
+                    } else if (element.tagName === 'TITLE') {
+                        document.title = translation;
+                    } else {
+                        element.textContent = translation;
+                    }
+                }
+            });
+
+            // Update active language button
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.remove('active');
+                if (btn.textContent.toLowerCase() === lang) {
+                    btn.classList.add('active');
+                }
+            });
+        }
+
+        // Initialize language on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            switchLanguage(currentLang);
         });
     </script>
 </body>
